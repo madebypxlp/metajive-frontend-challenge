@@ -1,10 +1,11 @@
 import type Asset from '@/interfaces/asset'
+import type CTA from '@/interfaces/cta'
 
 export default interface TextImageProps {
-  headline: string
-  /** Rich text / WYSIWYG copy (may contain inline markup). */
-  body: string
+  title: string
+  /** Short attention-grabbing line rendered in accent colour. */
+  lead: string
+  description: string
   image: Asset
-  email: string
-  phone: string
+  ctas: CTA[]
 }
