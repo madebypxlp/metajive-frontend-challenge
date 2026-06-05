@@ -26,3 +26,31 @@ export const textImageContent: TextImageProps = {
     },
   ],
 }
+
+export const sliderContent: SliderProps = {
+  headline: 'Book the freezer, sample headline',
+  copy: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris aliquam eleifend dui, at sollicitudin nibh facilisis. Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
+  slides: [
+    {
+      src: '/images/slider-img.png',
+      alt: 'The Freezer cinema experience',
+      width: 660,
+      height: 300,
+      caption: 'Lorem ipsum dolor sit amet,',
+    },
+    {
+      src: '/images/slider-img-2.png',
+      alt: 'Premium large format screening',
+      width: 1200,
+      height: 503,
+      caption: 'Lorem ipsum dolor sit amet,',
+    },
+    {
+      src: '/images/slider-img-3.png',
+      alt: 'Private screening room',
+      width: 480,
+      height: 360,
+      caption: 'Lorem ipsum dolor sit amet,',
+    },
+  ],
+}
