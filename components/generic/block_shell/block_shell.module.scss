@@ -1,0 +1,28 @@
+@use '../../../styles/variables';
+
+.shell {
+  background-color: #0f1327;
+  padding-block: 40px;
+
+  @media (min-width: 1024px) {
+    padding-block: 80px;
+  }
+}
+
+.panel {
+  background: linear-gradient(180deg, #191f40 0%, #0f1327 97.36%);
+  border-radius: 16px;
+  padding: 24px 28px;
+
+  @media (min-width: 768px) {
+    padding: 40px 46px;
+  }
+
+  @media (min-width: 1024px) {
+    padding: 48px 62px;
+  }
+
+  @media (min-width: 1440px) {
+    padding: 56px 106px;
+  }
+}
