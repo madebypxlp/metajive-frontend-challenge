@@ -1,4 +1,5 @@
 import type TextImageProps from '@/components/blocks/text_image/text_image.interface'
+import type SliderProps from '@/components/blocks/slider/slider.interface'
 
 export const textImageContent: TextImageProps = {
   title: 'Book the Freezer',
