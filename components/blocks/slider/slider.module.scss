@@ -1,6 +1,151 @@
 @use '../../../styles/variables';
 
 .root {
-  // Add your styles here.
   display: block;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr;
+  padding: 40px 27px 72px 28px;
+
+  @media (min-width: 768px) {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 65px;
+    padding: 64px 46px 40px;
+  }
+
+  @media (min-width: 1024px) {
+    padding: 80px 62px 76px;
+    gap: 85px;
+  }
+
+  @media (min-width: 1440px) {
+    padding: 90px 192px 84px;
+    gap: 122px;
+  }
+}
+
+.headline {
+  margin: 0;
+  font-size: 32px;
+  line-height: 34px;
+  font-weight: 500;
+  margin-bottom: 24px;
+
+  @media (min-width: 1024px) {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  @media (min-width: 1440px) {
+    font-size: 48px;
+    line-height: 52px;
+  }
+}
+
+.copy {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: rgba(255, 255, 255, 0.5);
+
+  @media (min-width: 1024px) {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+.sliderWrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.swiper {
+  width: 100%;
+
+  @media (min-width: 1024px) {
+    overflow: visible !important;
+  }
+}
+
+.swiperSlide {
+  @media (min-width: 1024px) {
+    width: 676px;
+  }
+}
+
+.slide {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 676 / 289;
+}
+
+.slideImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.caption {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  margin: 0;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+.controls {
+  display: none;
+
+  @media (min-width: 1024px) {
+    display: flex;
+    position: absolute;
+    left: calc(50% + 314px);
+    top: 50%;
+    transform: translateY(-50%);
+    flex-direction: column;
+    z-index: 10;
+  }
+}
+
+.next,
+.prev {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background-color: #0f1327;
+  border: none;
+  cursor: pointer;
+
+  &.next {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  &.prev {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+  }
+}
+
+.arrow {
+  display: block;
+  width: 15px;
+  height: 12px;
+}
+
+.arrowFlipped {
+  transform: scaleX(-1);
 }
