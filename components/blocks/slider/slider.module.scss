@@ -2,6 +2,19 @@
 
 .root {
   display: block;
+  margin-bottom: 40px;
+
+  @media (min-width: 768px) {
+    margin-bottom: 64px;
+  }
+
+  @media (min-width: 1024px) {
+    margin-bottom: 80px;
+  }
+
+  @media (min-width: 1440px) {
+    margin-bottom: 96px;
+  }
 }
 
 .header {
