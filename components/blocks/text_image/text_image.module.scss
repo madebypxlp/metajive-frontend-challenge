@@ -1,6 +1,136 @@
-@use '../../../styles/variables';
+@use '../../../styles/variables' as *;
 
-.root {
-  // Add your styles here.
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+
+  @media (min-width: 768px) {
+    grid-template-columns: 1.3fr 1fr;
+    align-items: center;
+    gap: 65px;
+  }
+
+  @media (min-width: 768px) and (max-width: 1023px) {
+    align-items: stretch;
+  }
+
+  @media (min-width: 1024px) {
+    grid-template-columns: 1fr 1fr;
+    gap: 85px;
+  }
+
+  @media (min-width: 1440px) {
+    gap: 120px;
+  }
+}
+
+.media {
+  border-radius: 8px;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+
+  @media (min-width: 768px) and (max-width: 1023px) {
+    aspect-ratio: unset;
+  }
+}
+
+.image {
+  width: 100%;
+  height: 100%;
   display: block;
+  object-fit: cover;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+
+  @media (min-width: 1024px) {
+    max-width: 520px;
+    margin-top: 36px;
+  }
+
+  @media (min-width: 1440px) {
+    max-width: none;
+  }
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 500;
+  color: $color-white;
+  line-height: 1.15;
+  margin-bottom: 16px;
+
+  @media (min-width: 1024px) {
+    font-size: 36px;
+    margin-bottom: 24px;
+  }
+
+  @media (min-width: 1440px) {
+    font-size: 48px;
+  }
+}
+
+.lead {
+  font-size: 20px;
+  font-weight: 500;
+  color: $color-white;
+  line-height: 1.4;
+  margin-bottom: 16px;
+
+  @media (min-width: 768px) {
+    margin-bottom: 44px;
+  }
+
+  @media (min-width: 1024px) {
+    font-size: 24px;
+    margin-bottom: 46px;
+  }
+
+  @media (min-width: 1440px) {
+    margin-bottom: 16px;
+  }
+}
+
+.description {
+  font-size: 16px;
+  color: $color-white-muted;
+  line-height: 1.65;
+  margin-bottom: 20px;
+
+  @media (min-width: 768px) {
+    margin-bottom: 24px;
+  }
+
+  @media (min-width: 1024px) {
+    margin-bottom: 40px;
+  }
+
+  @media (min-width: 1440px) {
+    font-size: 20px;
+    margin-bottom: 66px;
+  }
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: max-content;
+  gap: 20px;
+
+  > * {
+    width: auto;
+  }
+
+  @media (min-width: 768px) {
+    gap: 10px;
+  }
+
+  @media (min-width: 1024px) {
+    gap: 17px;
+    grid-template-columns: repeat(2, max-content);
+    align-items: center;
+  }
 }

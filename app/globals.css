@@ -45,6 +45,8 @@ html {
 body {
   font-family: var(--font-sans);
   font-size: 1.6rem;
+  background-color: #0f1327;
+  color: #fff;
 }
 
 /* Development-only column overlay (toggled in app/page.tsx). */

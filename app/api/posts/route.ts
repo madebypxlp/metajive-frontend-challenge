@@ -18,6 +18,7 @@ const POSTS: Post[] = Array.from({ length: 12 }, (_, i) => {
       'A short summary of the post used to demonstrate the load-more pattern in the three-up block.',
     date: new Date(2026, 0, id).toISOString(),
     imageUrl: `https://picsum.photos/seed/post-${id}/640/360`,
+    url: `/posts/${id}`,
   }
 })
 

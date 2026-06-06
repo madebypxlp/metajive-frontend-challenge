@@ -5,4 +5,5 @@ export default interface Post {
   excerpt: string
   date: string
   imageUrl: string
+  url: string
 }

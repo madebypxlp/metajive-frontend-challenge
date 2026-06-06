@@ -1,6 +1,262 @@
-@use '../../../styles/variables';
+@use '../../../styles/variables' as *;
 
-.root {
-  // Add your styles here.
+.header {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin-bottom: 40px;
+
+  @media (min-width: 768px) {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 65px;
+  }
+
+  @media (min-width: 1024px) {
+    gap: 85px;
+    margin-bottom: 48px;
+  }
+
+  @media (min-width: 1440px) {
+    gap: 122px;
+    margin-bottom: 56px;
+  }
+}
+
+.headline {
+  margin: 0;
+  font-size: 32px;
+  line-height: 34px;
+  font-weight: 500;
+  margin-bottom: 24px;
+
+  @media (min-width: 768px) {
+    margin-bottom: 0;
+  }
+
+  @media (min-width: 1024px) {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  @media (min-width: 1440px) {
+    font-size: 40px;
+    line-height: 52px;
+  }
+}
+
+.copy {
+  margin: 0;
+  color: $color-white-muted;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+
+  @media (min-width: 1024px) {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+  }
+
+  @media (min-width: 1024px) {
+    gap: 54px;
+  }
+
+  @media (min-width: 1440px) {
+    gap: 66px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    > li {
+      animation: fade-slide-in 0.4s ease-out both;
+    }
+  }
+}
+
+.cardLink {
   display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.media {
+  margin: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 319 / 184;
+
+  @media (min-width: 768px) {
+    aspect-ratio: 210 / 117;
+  }
+
+  @media (min-width: 1024px) {
+    aspect-ratio: 264 / 147;
+  }
+
+  @media (min-width: 1440px) {
+    aspect-ratio: 307 / 171;
+  }
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: transform 0.4s ease;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cardLink:hover .image {
+    transform: scale(1.05);
+  }
+}
+
+.title {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 500;
+  margin: 16px 0;
+
+  @media (min-width: 768px) {
+    font-size: 16px;
+    line-height: 24px;
+    margin: 16px 0 12px;
+  }
+
+  @media (min-width: 1440px) {
+    margin: 25px 0 11px;
+  }
+}
+
+.excerpt {
+  color: $color-white-muted;
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 500;
+  margin-bottom: 56px;
+
+  @media (min-width: 768px) {
+    margin-bottom: 0;
+  }
+}
+
+.divider {
+  display: none;
+
+  @media (min-width: 768px) {
+    display: block;
+    border: none;
+    border-top: 1px solid $color-divider;
+    margin-top: 211px;
+    margin-bottom: 0;
+  }
+}
+
+.skeletonImage,
+.skeletonTitle,
+.skeletonExcerpt {
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.05);
+
+  @media (prefers-reduced-motion: no-preference) {
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.05) 25%,
+      rgba(255, 255, 255, 0.1) 50%,
+      rgba(255, 255, 255, 0.05) 75%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite linear;
+  }
+}
+
+.skeletonImage {
+  border-radius: 8px;
+  aspect-ratio: 319 / 184;
+
+  @media (min-width: 768px) {
+    aspect-ratio: 210 / 117;
+  }
+
+  @media (min-width: 1024px) {
+    aspect-ratio: 264 / 147;
+  }
+
+  @media (min-width: 1440px) {
+    aspect-ratio: 307 / 171;
+  }
+}
+
+.skeletonTitle {
+  height: 20px;
+  width: 75%;
+  margin: 16px 0;
+
+  @media (min-width: 768px) {
+    height: 16px;
+    margin: 16px 0 12px;
+  }
+
+  @media (min-width: 1440px) {
+    margin: 25px 0 11px;
+  }
+}
+
+.skeletonExcerpt {
+  height: 40px;
+  margin-bottom: 56px;
+
+  @media (min-width: 768px) {
+    margin-bottom: 0;
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: -200% 0;
+  }
+  to {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes fade-slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+
+  @media (min-width: 768px) {
+    margin-top: 45px;
+  }
+
+  > * {
+    min-width: 220px;
+    max-width: 220px;
+  }
 }
