@@ -59,6 +59,14 @@ const ThreeUpBlock = ({ headline, copy, initialPosts = [] }: ThreeUpProps) => {
             </article>
           </li>
         ))}
+        {isLoading &&
+          Array.from({ length: 3 }).map((_, i) => (
+            <li key={`skeleton-${i}`} aria-hidden="true">
+              <div className={styles.skeletonImage} />
+              <div className={styles.skeletonTitle} />
+              <div className={styles.skeletonExcerpt} />
+            </li>
+          ))}
       </ul>
 
       {hasMore && (

@@ -9,16 +9,18 @@ import 'swiper/css'
 
 import styles from './slider.module.scss'
 import type SliderProps from './slider.interface'
+import { useSectionReveal } from '@/hooks/use_section_reveal'
 
 const MIN_LOOP_SLIDES = 4
 
 const SliderBlock = ({ headline, copy, slides }: SliderProps) => {
   const swiperRef = useRef<SwiperRef>(null)
+  const rootRef = useSectionReveal<HTMLElement>()
   const copies = Math.ceil(MIN_LOOP_SLIDES / slides.length)
   const displaySlides = copies > 1 ? Array.from({ length: copies }).flatMap(() => slides) : slides
 
   return (
-    <section className={styles.root}>
+    <section ref={rootRef} className={styles.root}>
       <div className={`${styles.header} container`}>
         <h2 className={styles.headline}>{headline}</h2>
         <p className={styles.copy}>{copy}</p>

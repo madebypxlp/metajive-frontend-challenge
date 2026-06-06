@@ -4,6 +4,17 @@
   background-color: $color-bg;
   padding-block: 40px;
 
+  @media (prefers-reduced-motion: no-preference) {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+
+    &[data-visible] {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
   @media (min-width: 768px) {
     padding-block: 64px;
   }
