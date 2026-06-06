@@ -29,16 +29,12 @@ const SliderBlock = ({ headline, copy, slides }: SliderProps) => {
         <Swiper
           ref={swiperRef}
           modules={[Autoplay]}
-          slidesPerView={1.35}
+          slidesPerView="auto"
           centeredSlides
           spaceBetween={16}
           loop={true}
           speed={600}
           autoplay={{ delay: 5000, disableOnInteraction: false }}
-          breakpoints={{
-            768: { slidesPerView: 1.25 },
-            1024: { slidesPerView: 'auto' },
-          }}
           className={styles.swiper}
         >
           {displaySlides.map((slide, index) => (
