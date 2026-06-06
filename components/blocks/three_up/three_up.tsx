@@ -41,19 +41,21 @@ const ThreeUpBlock = ({ headline, copy, initialPosts = [] }: ThreeUpProps) => {
         {posts.map((post) => (
           <li key={post.id}>
             <article className={styles.card}>
-              <figure className={styles.media}>
-                <Image
-                  src={post.imageUrl}
-                  alt={post.title}
-                  width={307}
-                  height={171}
-                  className={styles.image}
-                />
-              </figure>
-              <div className={styles.body}>
-                <h3 className={styles.title}>{post.title}</h3>
-                <p className={styles.excerpt}>{post.excerpt}</p>
-              </div>
+              <a href={post.url} className={styles.cardLink}>
+                <figure className={styles.media}>
+                  <Image
+                    src={post.imageUrl}
+                    alt={post.title}
+                    width={307}
+                    height={171}
+                    className={styles.image}
+                  />
+                </figure>
+                <div className={styles.body}>
+                  <h3 className={styles.title}>{post.title}</h3>
+                  <p className={styles.excerpt}>{post.excerpt}</p>
+                </div>
+              </a>
             </article>
           </li>
         ))}

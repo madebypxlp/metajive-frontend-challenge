@@ -39,6 +39,7 @@ export const threeUpContent: ThreeUpProps = {
         'This auditorium is the pinnacle of motion picture presentation with the largest screens and the very best in projection and sound technology.',
       date: '2026-01-01T00:00:00.000Z',
       imageUrl: '/images/post-img-1.png',
+      url: '/experiences/cine-1-xl',
     },
     {
       id: 2,
@@ -47,6 +48,7 @@ export const threeUpContent: ThreeUpProps = {
         'The Ciné Capri® auditorium is the pinnacle of motion picture presentation with the largest screens and the very best in projection and sound technology.',
       date: '2026-01-02T00:00:00.000Z',
       imageUrl: '/images/post-img-2.png',
+      url: '/experiences/cine-capri',
     },
     {
       id: 3,
@@ -55,6 +57,7 @@ export const threeUpContent: ThreeUpProps = {
         'Harkins IMAX® at Arizona Mills is the largest IMAX screen in Arizona! It features Harkins Ultimate Rocker® – high back, rocking loveseats, an expanded concession stand and the most technologically advanced digital IMAX projection and sound system available today.',
       date: '2026-01-03T00:00:00.000Z',
       imageUrl: '/images/post-img-3.png',
+      url: '/experiences/imax',
     },
   ],
 }

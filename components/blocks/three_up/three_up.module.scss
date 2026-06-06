@@ -78,6 +78,13 @@
   }
 }
 
+.cardLink {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
 .media {
   margin: 0;
   border-radius: 8px;
@@ -113,11 +120,11 @@
   @media (min-width: 768px) {
     font-size: 16px;
     line-height: 24px;
-    margin: 16px 12px;
+    margin: 16px 0 12px;
   }
 
   @media (min-width: 1440px) {
-    margin: 25px 11px;
+    margin: 25px 0 11px;
   }
 }
 
