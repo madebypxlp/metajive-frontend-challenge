@@ -1,8 +1,7 @@
-@use '../../../styles/variables';
+@use '../../../styles/variables' as *;
 
 .image {
   display: block;
   width: 100%;
-  height: auto;
   object-fit: cover;
 }

@@ -1,4 +1,4 @@
-@use '../../../styles/variables';
+@use '../../../styles/variables' as *;
 
 .root {
   display: block;
@@ -63,7 +63,7 @@
   font-size: 16px;
   font-weight: 500;
   line-height: 24px;
-  color: rgba(255, 255, 255, 0.5);
+  color: $color-white-muted;
 
   @media (min-width: 1024px) {
     font-size: 20px;
@@ -127,7 +127,7 @@
   bottom: 20px;
   left: 16px;
   margin: 0;
-  color: #ffffff;
+  color: $color-white;
   font-size: 16px;
 }
 
@@ -156,7 +156,7 @@
   justify-content: center;
   width: 64px;
   height: 64px;
-  background-color: #0f1327;
+  background-color: $color-bg;
   border: none;
   cursor: pointer;
 

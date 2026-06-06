@@ -1,1 +1,17 @@
-// Add your variables here
+// Background & surface
+$color-bg: #0f1327;
+$color-panel-start: #191f40;
+
+// Text
+$color-white: #ffffff;
+$color-white-muted: rgba(255, 255, 255, 0.5);
+
+// Accent
+$color-accent: #ce2d3f;
+
+// UI
+$color-divider: rgba(216, 216, 216, 0.25);
+
+// Gradients
+$gradient-cta: linear-gradient(135deg, #9e2432 0%, $color-accent 100%);
+$gradient-panel: linear-gradient(180deg, $color-panel-start 0%, $color-bg 97.36%);

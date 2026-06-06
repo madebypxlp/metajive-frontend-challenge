@@ -1,4 +1,4 @@
-@use '../../../styles/variables';
+@use '../../../styles/variables' as *;
 
 .button {
   display: inline-flex;
@@ -21,14 +21,14 @@
 }
 
 .primary {
-  background: linear-gradient(135deg, #9e2432 0%, #ce2d3f 100%);
-  color: #ffffff;
+  background: $gradient-cta;
+  color: $color-white;
   border-color: transparent;
 }
 
 .outline {
-  border-color: #CE2D3F;
-  color: #ffffff;
+  border-color: $color-accent;
+  color: $color-white;
 }
 
 .icon {

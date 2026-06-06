@@ -1,7 +1,7 @@
-@use '../../../styles/variables';
+@use '../../../styles/variables' as *;
 
 .shell {
-  background-color: #0f1327;
+  background-color: $color-bg;
   padding-block: 40px;
 
   @media (min-width: 768px) {
@@ -18,7 +18,7 @@
 }
 
 .panel {
-  background: linear-gradient(180deg, #191f40 0%, #0f1327 97.36%);
+  background: $gradient-panel;
   border-radius: 16px;
   padding-block: 24px;
 

@@ -1,4 +1,4 @@
-@use '../../../styles/variables';
+@use '../../../styles/variables' as *;
 
 .header {
   display: grid;
@@ -9,7 +9,6 @@
     grid-template-columns: 1fr 1fr;
     align-items: start;
     gap: 65px;
-    margin-bottom: 40px;
   }
 
   @media (min-width: 1024px) {
@@ -47,7 +46,7 @@
 
 .copy {
   margin: 0;
-  color: rgba(255, 255, 255, 0.5);
+  color: $color-white-muted;
   font-size: 16px;
   line-height: 24px;
   font-weight: 500;
@@ -79,9 +78,6 @@
   }
 }
 
-.card {
-}
-
 .media {
   margin: 0;
   border-radius: 8px;
@@ -108,9 +104,6 @@
   object-fit: cover;
 }
 
-.body {
-}
-
 .title {
   font-size: 20px;
   line-height: 28px;
@@ -129,7 +122,7 @@
 }
 
 .excerpt {
-  color: rgba(255, 255, 255, 0.5);
+  color: $color-white-muted;
   font-size: 13px;
   line-height: 20px;
   font-weight: 500;
@@ -146,7 +139,7 @@
   @media (min-width: 768px) {
     display: block;
     border: none;
-    border-top: 1px solid rgba(216, 216, 216, 0.25);
+    border-top: 1px solid $color-divider;
     margin-top: 211px;
     margin-bottom: 0;
   }
