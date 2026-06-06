@@ -4,25 +4,34 @@
   background-color: #0f1327;
   padding-block: 40px;
 
+  @media (min-width: 768px) {
+    padding-block: 64px;
+  }
+
   @media (min-width: 1024px) {
     padding-block: 80px;
+  }
+
+  @media (min-width: 1440px) {
+    padding-block: 96px;
   }
 }
 
 .panel {
   background: linear-gradient(180deg, #191f40 0%, #0f1327 97.36%);
   border-radius: 16px;
-  padding: 24px 28px;
+  padding-block: 24px;
 
   @media (min-width: 768px) {
-    padding: 40px 46px;
+    padding-block: 40px;
   }
 
   @media (min-width: 1024px) {
-    padding: 48px 62px;
+    padding-block: 48px;
   }
 
   @media (min-width: 1440px) {
-    padding: 56px 106px;
+    padding-block: 56px;
+    margin-inline: 70px;
   }
 }
