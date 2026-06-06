@@ -38,6 +38,8 @@ const ThreeUpBlock = ({ headline, copy, initialPosts = [] }: ThreeUpProps) => (
     <div className={styles.actions}>
       <Button label="Load more" variant="primary" />
     </div>
+
+    <hr className={styles.divider} />
   </BlockShell>
 )
 

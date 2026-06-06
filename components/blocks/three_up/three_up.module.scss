@@ -140,5 +140,28 @@
   }
 }
 
+.divider {
+  display: none;
+
+  @media (min-width: 768px) {
+    display: block;
+    border: none;
+    border-top: 1px solid rgba(216, 216, 216, 0.25);
+    margin-top: 211px;
+    margin-bottom: 0;
+  }
+}
+
 .actions {
+  display: flex;
+  justify-content: center;
+
+  @media (min-width: 768px) {
+    margin-top: 45px;
+  }
+
+  > * {
+    min-width: 220px;
+    max-width: 220px;
+  }
 }
