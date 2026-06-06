@@ -4,12 +4,6 @@ import ResponsiveImage from '@/components/generic/responsive_image/responsive_im
 import styles from './text_image.module.scss'
 import type TextImageProps from './text_image.interface'
 
-/**
- * Task A — Text + Image
- *
- * Left: image. Right: headline, copy, and two CTA buttons.
- * Receives all content via props; no hardcoded strings in JSX.
- */
 const TextImageBlock = ({ title, lead, description, image, ctas }: TextImageProps) => (
   <BlockShell variant="panel">
     <div className={styles.grid}>

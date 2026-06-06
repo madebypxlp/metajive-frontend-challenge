@@ -10,13 +10,12 @@ import 'swiper/css'
 import styles from './slider.module.scss'
 import type SliderProps from './slider.interface'
 
-// Swiper loop + centeredSlides requires: slides >= slidesPerView + slidesPerGroup + 1
-// With slidesPerView ~1.35 that means at least 4 slides. Duplicate when below that.
 const MIN_LOOP_SLIDES = 4
 
 const SliderBlock = ({ headline, copy, slides }: SliderProps) => {
   const swiperRef = useRef<SwiperRef>(null)
-  const displaySlides = slides.length < MIN_LOOP_SLIDES ? [...slides, ...slides] : slides
+  const copies = Math.ceil(MIN_LOOP_SLIDES / slides.length)
+  const displaySlides = copies > 1 ? Array.from({ length: copies }).flatMap(() => slides) : slides
 
   return (
     <section className={styles.root}>

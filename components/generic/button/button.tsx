@@ -14,7 +14,12 @@ const Button = ({
 
   if (href) {
     return (
-      <a href={href} className={classes} aria-label={ariaLabel}>
+      <a
+        href={disabled ? undefined : href}
+        className={classes}
+        aria-label={ariaLabel}
+        aria-disabled={disabled || undefined}
+      >
         {label}
       </a>
     )
