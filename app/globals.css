@@ -8,6 +8,10 @@
   --color-light-blue: #64b5f6;
   --color-black: #000000;
   --color-white: #ffffff;
+  --color-navy-light: #191F40;
+  --color-navy-dark: #0F1327;
+  --color-red-dark:#CE2D3F;
+  --color-red-light: #9E2432;
 
   --breakpoint-sm: 375px;
   --breakpoint-md: 768px;
@@ -22,16 +26,92 @@
 @utility container {
   max-width: 100%;
   margin-inline: auto;
-  padding-inline: 20px;
-
-  @media (width >= 768px) {
-    padding-inline: 70px;
-  }
+  height: 100vh;
+  padding: 40px 0;
 
   @media (width >= 1780px) {
     max-width: 1780px;
     padding-inline: 0;
   }
+}
+
+/* Section padding system - responsive vertical spacing */
+@utility section-padding {
+  padding-inline: 0;
+  padding-block: 4rem;
+
+  @media (width >= 768px) {
+    padding-block: 6.4rem;
+  }
+
+  @media (width >= 1024px) {
+    padding-block: 9.6rem;
+  }
+
+    @media (width >= 1440px) {
+    padding-inline: 8.5rem;
+    padding-block: 9.6rem;
+  }
+}
+
+/* Content div padding system - responsive horizontal and vertical spacing */
+@utility content-padding {
+  padding-inline: 2.8rem;
+  padding-block: 2.4rem;
+
+  @media (width >= 768px) {
+    padding-inline: 4.6rem;
+    padding-block: 4rem;
+  }
+
+  @media (width >= 1024px) {
+    padding-inline: 6.4rem;
+    padding-block: 5.6rem;
+  }
+}
+
+/* Column gap system - responsive horizontal spacing for grid columns */
+@utility column-gap-responsive {
+  column-gap: 0;
+
+  @media (width >= 768px) {
+    column-gap: 8.5rem;
+  }
+
+  @media (width >= 1024px) {
+    column-gap: 12rem;
+  }
+}
+
+@utility text-xlarge {
+  font-size: 3.2rem;
+
+  @media (width >= 1024px) {
+    font-size: 3.6rem;
+  }
+
+  @media (width >= 1440px) {
+    font-size: 4.8rem;
+  }
+}
+
+@utility text-large {
+  font-size: 2rem;
+
+  @media (width >= 1024px) {
+    font-size: 2.4rem;
+  }
+}
+
+@utility text-medium {
+  font-size: 1.6rem;
+    @media (width >= 1024px) {
+    font-size: 2rem;
+  }
+}
+
+@utility text-small {
+  font-size: 1.3rem;
 }
 
 /* ---------------------------------------------------------------------------
