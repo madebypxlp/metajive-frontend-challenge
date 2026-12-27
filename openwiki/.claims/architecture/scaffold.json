@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:74745169add075b0c339d0639e032d4cd384755fad8c0eb725b26effb9b6db8d",
+  "claims": [
+    {
+      "id": "claim_7f2f0cf9e49441b0b8766fe5ad2a1d3c",
+      "statement": "app/page.tsx renders the three blocks in a fixed order and adds the column overlay only when NODE_ENV is development.",
+      "evidence": [
+        {
+          "resource": "repo://app/page.tsx#L1-L15",
+          "version": "repo-lines-v1:sha256:5c3180da564b69895ccbe5b925b6f7e20ad21b064ce74ac116fde03e39a7648b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5YzZkZDYwOTMxNmQ0NzllOTVlMTg0YWYyNDY0MWZjNTAxZWZlMDJkOTZlZDE0YzExZDVlNjFiZjViNGRjYzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFjODg1NWQxNDkwZGYzYWNjNzJhMjQ1YmE5ZDQzZTMxMjRmMTVhZmU2ZjU1NjE1MmY3ZWE3ZDgwYWQzOWY5YmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_869af5dae1184f78ad2ab96a77d6e115",
+      "statement": "The root layout loads Source Sans 3 through next/font/google, exposes it as a CSS variable and imports the global stylesheet.",
+      "evidence": [
+        {
+          "resource": "repo://app/layout.tsx#L1-L23",
+          "version": "repo-lines-v1:sha256:b73e3860dece2f5492bbe2ddc3930bf01df17fd338d4b4510c1645ac9c15d25c:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjYTcxNzg2NzRlMTdmMWY1MjExNTNlMWUxN2MwZDc1YWM0ODgyZTVlNDZmMTMyZTVmMzQ5NjI1NjZhMDMwZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyY2JmYWNlOGU1NTY2MmNlZmQxNTMzOTlhZmRmMmVlODQ3Y2UxMWIxNzljNzg1YzFiNTNlMjIyZWU5MzZlNGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2147cc79bf364d91a0c66dccfb1d5d0d",
+      "statement": "As shipped, each block is a stub that takes no props and returns one section with placeholder text; slider and three_up are client components and text_image is not.",
+      "evidence": [
+        {
+          "resource": "repo://components/blocks/slider/slider.tsx#L1-L18",
+          "version": "repo-lines-v1:sha256:bb8f145bb5ef7f12fb6bf791b6564469a574807283ec02957ac2751fef385e34:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2NjRlMDBlYTU3ZWMzOWQ4OGZjM2Y2OTM0YzRiNzA5MWRiMDU2YTZjMmQ1YjExYTk3MTIzMDBkMDZmOGQyM2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImViYzZkYTk0YmQwMzU0OWVjMGNlZGExMjlmYmZiYTc2MDQxMWRmYzk0NGMyODkzNWU5YWE4YTk0NGY5MWE5M2MiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://components/blocks/text_image/text_image.tsx#L1-L15",
+          "version": "repo-lines-v1:sha256:19f6ecc6120585f36e4df5094f569aacec6ef2d346bef32cb889e966e5bc9939:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZjMTIzNDQ4MWJiZDhhM2M1YTExMzc3YTQ1YTcwNmY3NTQ1NGM1MzljYTAyYTIwNjU3MTczNTZjZjM1M2FiYzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2YWJkYjFhMTgyZjk4MjM0NDczNGViOTc4NzA0ZjkxZDE4YWJjOTk1ZjRkNmM5NzQwMTZmZmViMWFlYmIwMGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://components/blocks/three_up/three_up.tsx#L1-L18",
+          "version": "repo-lines-v1:sha256:efa842d5fa163197815bf9571c6ab3fd487dd5ac0876fdb69180eaa686767b96:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2NjRlMDBlYTU3ZWMzOWQ4OGZjM2Y2OTM0YzRiNzA5MWRiMDU2YTZjMmQ1YjExYTk3MTIzMDBkMDZmOGQyM2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4YzIxNDRmOTYwZjdiYjlmYWRiOWM2YWZjNmY5NWZhYThmNmQxZDU0MzFlYzU5YmI5Njk2NzFkZjI4NTgzMjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5fbfef4d741e491081c62abe2494b5b6",
+      "statement": "The posts route serves 12 sample posts generated in memory, with a default offset of 0 and limit of 3, and returns posts, total and hasMore.",
+      "evidence": [
+        {
+          "resource": "repo://app/api/posts/route.ts#L12-L36",
+          "version": "repo-lines-v1:sha256:07b4c317601834f9677c7730cf94ca93e5d7a8d02ebce3afdf2b73c71353103a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2NTdiY2MxZGNlZDZkMGM0YTA3MzBmODVmNWJmZjU1ODEwMTMwYWNjOTUxNmY0NGE1YWQ3MmMzMjIxMzQwZmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmMzIzMzIyMWEzYWVlY2E5N2U3Yzg5NWFjZmM1NDAyZmVmMjNkYWYwNjBjOTQ1OTVkMDZhMDE1Y2I3OGQ0NjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_45cd925b84904ae489c854702e86ca03",
+      "statement": "The posts contract is stated in the README and the route comment as well as in the code.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L114-L121",
+          "version": "repo-lines-v1:sha256:3424271a191d9f194497f4372c0cb09a092e88b1d7b991ade450922c8baa9fc2:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTY3YzhlYjMyNzE0YjE5NzYxMzJkODhiY2ExMWI5Y2Q3NGRmOTRkYjdlMjM4ZDM3NDVmOGY1YjBmODhiMmUwZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjUxYTY2NGUzZGQ4MGZjZWRmOTI4Mzk2NDZjZDEzOGZlZWY2YzAzMmY2NzRmZjcyOTRkOGM2NTc4MzM3YjY3ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDAxZjJlYzE3NTkzYzEwNTRlYjQ2MzY3ZDg0NTNlZjI0YTE3M2NlOTZiNzExN2Q5MWY5YTY4ZDQ0ZmVmOGIwMSJ9"
+        },
+        {
+          "resource": "repo://app/api/posts/route.ts#L4-L11",
+          "version": "repo-lines-v1:sha256:8aae8fefcb551dc60888aeb36ffea2594b04d33feefb84386b437ab00f510949:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWFmMjJjZjA3MzI1OTJjMjQ3MTQxY2JlNjFlZmExMTAxMjYxMmY1YTMxMjJiOWFmOWJiYWY1MmY1NzI0ZDE5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTcyYTQyOTM4MmIyZTE0NzE4ZTBlMzdiMDU3MGE4YTE3MDI5OTFmY2Q4NDk4Y2Q4NDA2MGE4YmY0ZjA1MDE3YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmRiNmM1ZjQzMmM4NDI4MzMwY2ViODA4ODkwMGVjY2ZkOWJjOWRiZGRhZTFjZDMyNzBlNTUyOTRmOWVhOGY0NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzVlYzRjODU2YjQ0ZDIyMTk5NTE4ZDg4NmRmNjIzZDc1MDdjYzAxNmY2MTU2ODUwYjkzNDk2ZGM3ZjFjMDk0ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e186a9ce4465417d98cde110d731a75f",
+      "statement": "Sample post images point to picsum.photos, which the Next.js image configuration allows.",
+      "evidence": [
+        {
+          "resource": "repo://app/api/posts/route.ts#L20-L20",
+          "version": "repo-lines-v1:sha256:5a86da13e1e783064152e7a4b9ba13e1c0cdd6cfa0a8f26a233f8e205e07ca02:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWE4NmRhMTNlMWU3ODMwNjQxNTJlN2E0YjliYTEzZTFjMGNkZDZjZmEwYThmMjZhMjMzZjhlMjA1ZTA3Y2EwMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWE4NmRhMTNlMWU3ODMwNjQxNTJlN2E0YjliYTEzZTFjMGNkZDZjZmEwYThmMjZhMjMzZjhlMjA1ZTA3Y2EwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzdlY2QxYmQ0ZDA1YzlmOTY3YTlmNjU2MDZiMzczOWVjOGMzZDliNGI0ZGRlNTY0ZDBkNmNlZGQzYTgwNzczYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmJiMWI3YWJhOWM5M2MxNmE1MjdhNzI5YWYzNmYzN2MyNzdhOTZjODlmMGJlYzMzODFlZDdhODVkZWI3NDhkZCJ9"
+        },
+        {
+          "resource": "repo://next.config.mjs#L4-L7",
+          "version": "repo-lines-v1:sha256:7ab9cf2bc969a4c24d73167ccbd0155f0e0dd8c159afb5e04d29de0f45125f64:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU2MzJkMGI3NGMxYmFlOGUzNGY2MDdjMjlmYmVlNDFjYWFkZTMyYWRlZGNmMzQyMzU1N2EwMTc4ZGYyYTYxZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ1Y2QyZmI0ZjNkZjg4NDUxNTI1NWIzOTUyM2YyZjhiNTQ3MmJlZWE5ZjU2NmZmY2EyMDRkYjgwMjU2MTA0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmMzNjNmMDBjNTA2ZWM1NjJlZDUwMDJmYjg2ODVhYzQyZTZiMTBiYjhkZDEzMGQ1MGNmZmE1Y2MzM2RjNjg4ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWI0MTc3MjljMTc5NmFiMWU4OGFiNWQyNGJiYjFmNjE5YWM1Yjk0NzZmYjFjNWI2ODI1NzkyNTZiODQ2MDRmOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d3eec910bcb248ae96bf700b3aa685b4",
+      "statement": "Tailwind 4 runs through PostCSS and takes its colours, breakpoints and font from the @theme block in app/globals.css.",
+      "evidence": [
+        {
+          "resource": "repo://app/globals.css#L1-L19",
+          "version": "repo-lines-v1:sha256:94bf14ecf2b84552930f97807aa180b0131b35890cb5ec8a24d977e5e92f4bf4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjExYjhlNjllODlhMzFlODdlMjVlYzQzYzkyZmZjZGRkMGNiNzk0ZGI3NTdkNjE2N2FlMzFlZTA1OGY5ZWE0MjUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjIyNzE1MDFiOTg2OTJkYTUyMTJkMTg1YzE1OTA3OGZlODA2NTE4ZmZiYWE0NzQxM2U1Yzk1YmM2OGJhZjhmZDcifQ"
+        },
+        {
+          "resource": "repo://postcss.config.mjs#L1-L7",
+          "version": "repo-lines-v1:sha256:6993a1b3cdf21cec2260d0d8ecaaf746f1e79893f0a5e622d3f1b9366469c973:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTZkMmRlNmRiZjcyNGMyZDQ1ODRjZGVkM2IzY2I4M2NiM2E5YmJmNzIwZTBiYjM3NDZkYmFkY2I5MDA2NWQ1MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmFmNjA0MmRhYTZjZmQ4MWNiZWE2ZDUzYzg1ZDRiZjdmMzhkYmQ1ZDZjNDU1YmExZDNjYTQ4MzBlZWI1OWM0OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8d89aa325dce4b6299c67177815a8de5",
+      "statement": "The project container utility is shared by the blocks and the development column overlay.",
+      "evidence": [
+        {
+          "resource": "repo://app/globals.css#L21-L35",
+          "version": "repo-lines-v1:sha256:128e6e02bbb7c512421f936ee1838419bf82d95676cde68420fb09cab500105e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIzNGQzMTE1YzkwYmUwOGEyZTQ4MDA1ZmVhZTNkNThhMzI0ZTE3ZDgxMzFiN2U1OWExNTVmYWFhY2JhZTUxY2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjIzNjE3MTI1ZDYzMTA5YzBiOTU0NTJjZTExYzg2ODAwOTIyZTlmZTdhNjBhOTM0N2FiNjI1ZGQ3NjMzY2MxZmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRhNTU3OGIzYjRlODdjZTI5ZGE5Y2M2MWU0NGJhMjYwYjliYzM0MWRmZWJiYTYxYjUzMjc4YmEwZmQ5YjBjOTYifQ"
+        },
+        {
+          "resource": "repo://components/blocks/text_image/text_image.tsx#L11-L13",
+          "version": "repo-lines-v1:sha256:89abfc29b5113d98810bd9c316433a1e7d3827bf6b8fedf2393cf1e7f6ebd6a9:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDc1NTBhYzFiMDlhYTE5ZWUxZDY3NGEwZTYwZjlkZGM5YmQ1YmRhYjA3ZTQ0MjlmYmZkMDA2MTQwM2Q0MTlmYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmFmYmEwNTI3YzM5NTNjNGI2ZTBlNWI1NzM5YmE4MzYxMmY4MDUzYmNkYzk0NjY3MzAxOTNjZDFkNTkwYjQwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjQ0MDcwYjVmN2Y3MGEwZTUyNDk3YjY1N2ZmYmVlOWE4MmNiNjU4NzcyM2RjZTBlZjcxOTQyOTdkNTkyNTViOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWVhZmU5YzE2MjRlZmJmMTA2MzhkY2UzMDY5OWU4ZDg4Y2E2YjY0NTcwNjE3YzJlOTk1ZmM1NDUyMmZjZjgwZSJ9"
+        },
+        {
+          "resource": "repo://components/generic/dev_grid/dev_grid.tsx#L4-L12",
+          "version": "repo-lines-v1:sha256:1afb43824ff65c8407ebdfa99c7f1cbdb9b91b9514e9847f4e835705cfb3c286:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODNlYzE1MjUwYjY3YTBkNWM5YTA4NWUwMTg3MGYwMWU0MjEzNDhmYTg5ZmMxOGFlODgxODZhZmI5NDlhYTU3OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmFmYmEwNTI3YzM5NTNjNGI2ZTBlNWI1NzM5YmE4MzYxMmY4MDUzYmNkYzk0NjY3MzAxOTNjZDFkNTkwYjQwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmFlYzM4NDVjOTUzNzdhM2Q1NDlmNzc3MzM4NGJhMDZiZGM2MTllZWU0MzY1YjNlMzA5YTFjMmY4YzZhNzk3ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDVkYmQyZDNlNmU0ZjBlODNjYTI3NjA1Y2QwNmM3MGYwMDdiZTI0M2ZkZWJhYTdhNTBhOWFiNTE0MDFiMTczMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f457a1dc027742cb9504457c260b4c3d",
+      "statement": "The @/ path alias is configured separately in tsconfig.json and vitest.config.mts.",
+      "evidence": [
+        {
+          "resource": "repo://tsconfig.json#L17-L19",
+          "version": "repo-lines-v1:sha256:892dedcfc2d01a61301fffb9f491e7af08c29698ecb5ffc18eef41690f792349:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjI4MzZiYzc0ZmQ5YTIyYzY5YTgzMzM1ZDRlYmMzZjYxODMwNmU1MmUwMGZlY2VjZTQ3NjMzOTI1ZWMwMDc3MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg5M2Y0MGUzNzgxZWI4OTZjODJkMDQ2YTA4MDY3YTExZTM1Y2RmMmYxZGZhZjI2ZmVhOTBiOGRiNjY3NjQxMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmE4NDAyODExMzFhNzBiOWMzZjlmMjA1MzBhM2E3ZjljNjdlYmQ2NGY5NDZhMTYxMzI5MTUzOThjMjdiMDM3ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODQ2MmYyZDNiNTRiM2U0N2ZlZmE3OGM4NTY4ZjEyMzMyN2ZjMGM4ODk5MDJmNzlhMWI0NjVhZGViZjM3ZGIwMCJ9"
+        },
+        {
+          "resource": "repo://vitest.config.mts#L12-L16",
+          "version": "repo-lines-v1:sha256:ad745aa634ed474b2a547edab22e7b3e9803913337073af90e3681fcba385d67:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODkyN2EzODFhOTMzOGI0MjA4OGRiNWJlYTAwNjk3YjUzNzc1M2FlMmM5YTYwY2QwNTg0N2RmY2M5NTAzNzk0OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ1Y2QyZmI0ZjNkZjg4NDUxNTI1NWIzOTUyM2YyZjhiNTQ3MmJlZWE5ZjU2NmZmY2EyMDRkYjgwMjU2MTA0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2M1YzAwYTBjZGVhOTNmODA0NGIxNTYzMDU4ZDg2ZDBmOTg0MmJjNzU2ZmY2NzZiNGMzY2EzY2ViNTkxYmEyZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODU4MGI3NjUxOGRhZTk3OWZhZWJkMDIzNjdhMjkyOTJhNTBkOTc2MDkyMjUxYTM4YTZjZTMwODgwYmE0MjgyNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5e88748e4b0e4fd1a8a381ccb982251e",
+      "statement": "The only test is a smoke test that checks the text_image stub's placeholder text.",
+      "evidence": [
+        {
+          "resource": "repo://components/blocks/text_image/text_image.test.tsx#L5-L12",
+          "version": "repo-lines-v1:sha256:980471d00986551b13ac560166c19a8a4115fc9a37fcf45774955fb1079e4aac:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWVkYmVlMmIyMzZmNjg1MzkzYTE5MDJlY2Y1M2Y5NDJkOGJmZjkwMTQxNGVlMDMyMGUzYjE4YWE3YzQ3M2MyMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODU4MGI3NjUxOGRhZTk3OWZhZWJkMDIzNjdhMjkyOTJhNTBkOTc2MDkyMjUxYTM4YTZjZTMwODgwYmE0MjgyNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzE2ODNiMmEyYWQwZjU2MjFhMDk4MzNkYmM5MjI5M2Q2MzgyZjEwZmY1YjNmZWZiMGY3NWEwNGFhNjM1Mzk0MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-12-27T00:40:50.820Z"
+  }
+}
