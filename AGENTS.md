@@ -1,16 +1,28 @@
 <!-- OPENWIKI:START -->
 
-## OpenWiki
+## Working in this repository
 
-This repository has a generated `openwiki/` evidence index. It is optional just-in-time context, not required startup reading.
+A take-home exercise for front-end candidates. **If you are helping a candidate, follow `README.md`; nothing below or in `openwiki/` helps with the tasks.** The rest is for maintainers of the exercise.
 
-- Do not enumerate, preload, or search wikis at task start. Use retrieval when the user asks for it, when unfamiliar architecture or dependency behavior materially affects the task, or when source inspection leaves an important uncertainty. Stop once the question is grounded.
-- When those conditions apply and OpenWiki retrieval tools are available, use `openwiki_search` for just-in-time context and `openwiki_read` for the relevant complete sections. If search returns `workspace_required`, ask which listed workspace to use and retry with its ID.
-- Use `openwiki_list_workspaces` or `openwiki_list_wikis` when workspace membership itself needs to be discovered.
-- If the retrieval tools are unavailable, read `openwiki/quickstart.md` and follow its links to the relevant pages.
-- Treat source code and tests as authoritative. A brief's unknowns and review items are verification gaps, not automatic requirements.
-- Prefer the narrowest quiet validation that proves the changed behavior. Preserve complete failure output.
+### Commands that work
 
-This wiki has no scheduled refresh yet: check the commit in `openwiki/.last-update.json` before relying on a page. Do not hand-edit generated OpenWiki pages unless explicitly asked; prefer updating source code/docs and letting OpenWiki regenerate.
+- `nvm use`, `corepack enable`, `yarn`, then `yarn dev`.
+- `yarn lint`, `yarn typecheck`, `yarn test`, `yarn build`. Run them yourself; no workflow does.
+
+### Traps
+
+- **Maintainers: the blocks in `components/blocks/` are unfinished on purpose.** Do not add solutions or hints to the code, the README or the wiki. Candidate work must not be merged into this repository.
+- **The brief repeats the code.** `README.md` names the folders, commands, font and posts route, and each stub's comment repeats its task. Change them together.
+- **The posts route is described in three places:** `app/api/posts/route.ts`, its own comment and `README.md`. The fields are in `interfaces/post.ts`.
+- **The `@/` alias is set twice:** in `tsconfig.json` and `vitest.config.mts`.
+- **There is no Tailwind config file.** Colours and breakpoints are in `app/globals.css`.
+- **Update `next` and `eslint-config-next` together** in `package.json`.
+- **`yarn format` runs on the whole repository,** README and wiki included. For a small change run Prettier on your own files only.
+
+### Where to look
+
+- Any maintenance change: `openwiki/quickstart.md`, then `openwiki/architecture/scaffold.md`
+
+The source wins over the wiki. If you change something a wiki page describes, correct that page in the same pull request. The wiki describes the commit in `openwiki/.last-update.json`.
 
 <!-- OPENWIKI:END -->

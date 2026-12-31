@@ -51,7 +51,7 @@ This is a Next.js App Router project with one page. There is no CMS and no datab
 
 ## Block stubs
 
-Each block has a folder in `components/blocks/` with three main files:
+Each block has a folder in `components/blocks/` with three files. `text_image` also has the test.
 
 | File | Purpose |
 | --- | --- |
@@ -59,15 +59,22 @@ Each block has a folder in `components/blocks/` with three main files:
 | `<name>.module.scss` | Its styles. As shipped, one near-empty `.root` rule. |
 | `<name>.interface.ts` | A TypeScript interface for its props. |
 
-The stubs take no props, and nothing imports the three props interfaces yet. `slider` and `three_up` are marked `'use client'`; `text_image` is not. Shared types live in `interfaces/`: `Asset` for media and `Post` for posts.
+Shared types live in `interfaces/`: `Asset` for media and `Post` for posts.
 
-To add another block to the exercise, copy this folder pattern, import the component in `app/page.tsx`, and describe the task in `README.md`.
+To add another block to the exercise:
+
+1. Copy this folder pattern under `components/blocks/`. Keep it a stub.
+2. Import and render it in `app/page.tsx`.
+3. Describe the task in `README.md`, which also gives the number of blocks and the time limit.
+4. Run the checks in the [quickstart](../quickstart.md).
+
+To remove or rename one, change the same three places. The comment at the top of each stub repeats its task, so change it with the README.
 
 ## Mock posts route
 
-`app/api/posts/route.ts` answers `GET /api/posts`. It builds 12 sample posts in memory when the module loads, and nothing is stored. Post images are links to `picsum.photos`, a host that `next.config.mjs` allows for Next.js images.
+`app/api/posts/route.ts` answers `GET /api/posts`. It builds 12 sample posts in memory when the module loads, and nothing is stored. Post images are links to `picsum.photos`. `next.config.mjs` names that host too, so change both.
 
-The route takes `offset` and `limit`. Without usable numbers it falls back to an offset of 0 and a limit of 3. It returns `posts`, `total` and `hasMore`. The README and the comment in the route both state this contract, so change all three together, along with `interfaces/post.ts` if a field changes.
+The README and the comment in the route both state the request and response, so change all three together, along with `interfaces/post.ts` if a field changes. Other files import that type, so run `yarn typecheck`.
 
 ## Styling
 
@@ -76,21 +83,19 @@ Two systems sit side by side:
 - **Tailwind 4**, run through PostCSS. There is no separate Tailwind config file: colours, breakpoints and the font are set in the `@theme` block of `app/globals.css`.
 - **SCSS modules**, one per block. Each one loads `styles/_variables.scss`, which holds only a comment.
 
-`app/globals.css` also defines a project `container` utility with its own gutters and maximum width, and sets the root font size so that 1rem is 10px.
+`app/globals.css` also defines a project `container` utility with its own gutters and maximum width, and sets the root font size.
 
 The column overlay, `components/generic/dev_grid/dev_grid.tsx`, uses that same `container` utility. A change to the utility moves the overlay and the blocks together.
 
 ## Tooling
 
 - **Path alias.** `@/` points to the repository root. It is set in both `tsconfig.json` and `vitest.config.mts`, so change both.
-- **Tests.** Vitest runs in jsdom with Testing Library. The one test is a smoke test that checks that the `text_image` stub renders its placeholder text. If you reword that stub, update the test. The other two blocks and the posts route have no tests.
+- **Tests.** Vitest runs in jsdom with Testing Library. The one test is a smoke test of the `text_image` stub.
 - **Lint.** ESLint uses the Next.js core-web-vitals and TypeScript rule sets.
 - **Format.** Prettier uses single quotes, trailing commas and no semicolons.
 
 ## Easy to break
 
 - **The brief and the code drifting apart.** The README names component folders, commands, the route and its response. No check compares them. Reread the README after any rename.
-- **The posts contract.** Types catch a wrong field on a post. No test covers paging or the response itself.
-- **The SCSS import path.** Each block module reaches `styles/` by a relative path, so moving a block to a different depth breaks it. `yarn build` compiles the page and its styles.
-
-See the [quickstart](../quickstart.md) for the commands.
+- **The SCSS import path.** Each block module reaches `styles/` by a relative path, so moving a block to a different depth breaks it.
+- **The font.** `app/layout.tsx` gets it through `next/font/google`. The README names it, so change both.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:74745169add075b0c339d0639e032d4cd384755fad8c0eb725b26effb9b6db8d",
+  "pageVersion": "sha256:ee58afce97031fd1bd00235ed4b1fcf4d92e568ea93b0d56a523e18fc6cdd668",
   "claims": [
     {
       "id": "claim_7f2f0cf9e49441b0b8766fe5ad2a1d3c",
@@ -23,8 +23,7 @@
       ]
     },
     {
-      "id": "claim_2147cc79bf364d91a0c66dccfb1d5d0d",
-      "statement": "As shipped, each block is a stub that takes no props and returns one section with placeholder text; slider and three_up are client components and text_image is not.",
+      "statement": "As shipped, each block is a stub that returns one section with placeholder text.",
       "evidence": [
         {
           "resource": "repo://components/blocks/slider/slider.tsx#L1-L18",
@@ -38,17 +37,18 @@
           "resource": "repo://components/blocks/three_up/three_up.tsx#L1-L18",
           "version": "repo-lines-v1:sha256:efa842d5fa163197815bf9571c6ab3fd487dd5ac0876fdb69180eaa686767b96:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ2NjRlMDBlYTU3ZWMzOWQ4OGZjM2Y2OTM0YzRiNzA5MWRiMDU2YTZjMmQ1YjExYTk3MTIzMDBkMDZmOGQyM2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ4YzIxNDRmOTYwZjdiYjlmYWRiOWM2YWZjNmY5NWZhYThmNmQxZDU0MzFlYzU5YmI5Njk2NzFkZjI4NTgzMjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
-      ]
+      ],
+      "id": "claim_17642688eb2b40b88dbc2c8f12c7541f"
     },
     {
-      "id": "claim_5fbfef4d741e491081c62abe2494b5b6",
-      "statement": "The posts route serves 12 sample posts generated in memory, with a default offset of 0 and limit of 3, and returns posts, total and hasMore.",
+      "statement": "The posts route serves 12 sample posts generated in memory.",
       "evidence": [
         {
-          "resource": "repo://app/api/posts/route.ts#L12-L36",
-          "version": "repo-lines-v1:sha256:07b4c317601834f9677c7730cf94ca93e5d7a8d02ebce3afdf2b73c71353103a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2NTdiY2MxZGNlZDZkMGM0YTA3MzBmODVmNWJmZjU1ODEwMTMwYWNjOTUxNmY0NGE1YWQ3MmMzMjIxMzQwZmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmMzIzMzIyMWEzYWVlY2E5N2U3Yzg5NWFjZmM1NDAyZmVmMjNkYWYwNjBjOTQ1OTVkMDZhMDE1Y2I3OGQ0NjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+          "resource": "repo://app/api/posts/route.ts#L12-L22",
+          "version": "repo-lines-v1:sha256:101071766dc762ead98800cc676216fbf5e16d552606144e0d94a2b7bef8ecaa:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM2NTdiY2MxZGNlZDZkMGM0YTA3MzBmODVmNWJmZjU1ODEwMTMwYWNjOTUxNmY0NGE1YWQ3MmMzMjIxMzQwZmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1ODBiNzY1MThkYWU5NzlmYWViZDAyMzY3YTI5MjkyYTUwZDk3NjA5MjI1MWEzOGE2Y2UzMDg4MGJhNDI4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNmMzIzMzIyMWEzYWVlY2E5N2U3Yzg5NWFjZmM1NDAyZmVmMjNkYWYwNjBjOTQ1OTVkMDZhMDE1Y2I3OGQ0NjciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMyZjE5ZmQ0OWQwYzBhNzY5YWQ4MzMwNjBjYWI0MTk1MjJiYjE4NjY2MjQwOTA3M2U2MGEwOWMzNzdkMWM3MDcifQ"
         }
-      ]
+      ],
+      "id": "claim_ee435ae4b25e4db88b845788983a4383"
     },
     {
       "id": "claim_45cd925b84904ae489c854702e86ca03",
@@ -65,8 +65,7 @@
       ]
     },
     {
-      "id": "claim_e186a9ce4465417d98cde110d731a75f",
-      "statement": "Sample post images point to picsum.photos, which the Next.js image configuration allows.",
+      "statement": "The sample post image host is named in the posts route and in next.config.mjs.",
       "evidence": [
         {
           "resource": "repo://app/api/posts/route.ts#L20-L20",
@@ -76,7 +75,8 @@
           "resource": "repo://next.config.mjs#L4-L7",
           "version": "repo-lines-v1:sha256:7ab9cf2bc969a4c24d73167ccbd0155f0e0dd8c159afb5e04d29de0f45125f64:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU2MzJkMGI3NGMxYmFlOGUzNGY2MDdjMjlmYmVlNDFjYWFkZTMyYWRlZGNmMzQyMzU1N2EwMTc4ZGYyYTYxZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ1Y2QyZmI0ZjNkZjg4NDUxNTI1NWIzOTUyM2YyZjhiNTQ3MmJlZWE5ZjU2NmZmY2EyMDRkYjgwMjU2MTA0MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmMzNjNmMDBjNTA2ZWM1NjJlZDUwMDJmYjg2ODVhYzQyZTZiMTBiYjhkZDEzMGQ1MGNmZmE1Y2MzM2RjNjg4ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWI0MTc3MjljMTc5NmFiMWU4OGFiNWQyNGJiYjFmNjE5YWM1Yjk0NzZmYjFjNWI2ODI1NzkyNTZiODQ2MDRmOCJ9"
         }
-      ]
+      ],
+      "id": "claim_545f1fb685b44a338669aeefc27ce697"
     },
     {
       "id": "claim_d3eec910bcb248ae96bf700b3aa685b4",
@@ -125,14 +125,46 @@
       ]
     },
     {
-      "id": "claim_5e88748e4b0e4fd1a8a381ccb982251e",
-      "statement": "The only test is a smoke test that checks the text_image stub's placeholder text.",
+      "statement": "The only test is a smoke test of the text_image stub.",
       "evidence": [
         {
           "resource": "repo://components/blocks/text_image/text_image.test.tsx#L5-L12",
           "version": "repo-lines-v1:sha256:980471d00986551b13ac560166c19a8a4115fc9a37fcf45774955fb1079e4aac:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWVkYmVlMmIyMzZmNjg1MzkzYTE5MDJlY2Y1M2Y5NDJkOGJmZjkwMTQxNGVlMDMyMGUzYjE4YWE3YzQ3M2MyMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODU4MGI3NjUxOGRhZTk3OWZhZWJkMDIzNjdhMjkyOTJhNTBkOTc2MDkyMjUxYTM4YTZjZTMwODgwYmE0MjgyNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzE2ODNiMmEyYWQwZjU2MjFhMDk4MzNkYmM5MjI5M2Q2MzgyZjEwZmY1YjNmZWZiMGY3NWEwNGFhNjM1Mzk0MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
         }
-      ]
+      ],
+      "id": "claim_da3a1ea6e0be4bdeadfc2567e037544e"
+    },
+    {
+      "statement": "The comment at the top of each stub repeats its task from the README.",
+      "evidence": [
+        {
+          "resource": "repo://components/blocks/text_image/text_image.tsx#L3-L10",
+          "version": "repo-lines-v1:sha256:dd866fd9553c98a82cc269dd02dcbddc789131ae77d0fd134c5d3b3a6d872910:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWFmMjJjZjA3MzI1OTJjMjQ3MTQxY2JlNjFlZmExMTAxMjYxMmY1YTMxMjJiOWFmOWJiYWY1MmY1NzI0ZDE5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTcyYTQyOTM4MmIyZTE0NzE4ZTBlMzdiMDU3MGE4YTE3MDI5OTFmY2Q4NDk4Y2Q4NDA2MGE4YmY0ZjA1MDE3YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTVlZDNlNzI1MDUxMDY2MmJlNjdmMjczNTczNmFjOTMzY2Q0YmM5YmQyMjFlNDQ0ZmViMDI1YzllODcxMzg4MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODlhYmZjMjliNTExM2Q5ODgxMGJkOWMzMTY0MzNhMWU3ZDM4MjdiZjZiOGZlZGYyMzkzY2YxZTdmNmViZDZhOSJ9"
+        },
+        {
+          "resource": "repo://components/blocks/slider/slider.tsx#L5-L13",
+          "version": "repo-lines-v1:sha256:ec40dc579cab03c2c9465a6f3b329ef36fe52cbbd9bbe3c52aac888d066ae00e:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWFmMjJjZjA3MzI1OTJjMjQ3MTQxY2JlNjFlZmExMTAxMjYxMmY1YTMxMjJiOWFmOWJiYWY1MmY1NzI0ZDE5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTcyYTQyOTM4MmIyZTE0NzE4ZTBlMzdiMDU3MGE4YTE3MDI5OTFmY2Q4NDk4Y2Q4NDA2MGE4YmY0ZjA1MDE3YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTIwMzJkOTIwZmFmOTExOGIwYzc0MjlhZTRhNDJjMTFkY2Y0ZDUwNjkyMzYzYmVmNzBkZWU0NmMxNDkzN2NjMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTEzYmM1ZmJmOTI4NTM0NTE1NmI0YTA0YjJiYzA5NDdiZjc0ZTI2Yjg5YjRjZmZmZDY3NWFmZWIxZDhmNDc2ZCJ9"
+        },
+        {
+          "resource": "repo://components/blocks/three_up/three_up.tsx#L5-L13",
+          "version": "repo-lines-v1:sha256:a50a522a919aaf7b80a61c281407b4e4a0ae29879913ac060f6f90790fd8f3c5:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWFmMjJjZjA3MzI1OTJjMjQ3MTQxY2JlNjFlZmExMTAxMjYxMmY1YTMxMjJiOWFmOWJiYWY1MmY1NzI0ZDE5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTcyYTQyOTM4MmIyZTE0NzE4ZTBlMzdiMDU3MGE4YTE3MDI5OTFmY2Q4NDk4Y2Q4NDA2MGE4YmY0ZjA1MDE3YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGY5YzNmZjQzNjYxMjRkZTUxMTE2MGZmMzAyMmNiZTEzY2U2MTNkZWMyZDU5MmMyMDZiODczYTA0MjAwNDE5OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjU5ZDMxZjg2M2E0NzgxNjhmNzRjNTlhMTc2ZmUzMzhkZDJmYzZiM2NiMDg3ZmYzNWYwN2U4YzgyOWUxZWYwMiJ9"
+        }
+      ],
+      "id": "claim_1c941aff5068448cb22ca456d743a01a"
+    },
+    {
+      "statement": "The font is loaded in app/layout.tsx and named in the README.",
+      "evidence": [
+        {
+          "resource": "repo://app/layout.tsx#L1-L10",
+          "version": "repo-lines-v1:sha256:6e5915b4d455b85f08324cf3df999a1a71858c12bbead2bbbd2fbc1b66ef5250:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjYTcxNzg2NzRlMTdmMWY1MjExNTNlMWUxN2MwZDc1YWM0ODgyZTVlNDZmMTMyZTVmMzQ5NjI1NjZhMDMwZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1ODBiNzY1MThkYWU5NzlmYWViZDAyMzY3YTI5MjkyYTUwZDk3NjA5MjI1MWEzOGE2Y2UzMDg4MGJhNDI4MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdmMDQ3MDlhOGQ0NTU2NTgyMjhkNDNiMGFiZjFkY2JmNjYxOGQ4ZmQ5NDAzNmI1MDQxMTI0MzY5ZjNmYTVlMDUifQ"
+        },
+        {
+          "resource": "repo://README.md#L83-L85",
+          "version": "repo-lines-v1:sha256:41623178f89883b9d4ff31e7b324d19735420e8f27d3d7bcf390fe4585c7312f:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmI3MzNjMGZjOTg3NGNjMDYxNDhlNWE3OWMzNjgxNzVmZmQ3NDNjNzMxNDI3MDU0ZTc1ZjhkNzNkOGNlNWQ2ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzY0ZGYxYjE1YTU0M2I2Yzc5Y2Q4MmU2YjI4MTEwZGU4YzBjYjI4MWNjNTlkMTIyNjRiNGE0M2U2Zjk2MzllNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTY5MzQ0MDUxOTFkYzFiMTJmZTgxNDBhMDQzNTE3NzEzZTdiZWQ1NGY3Yzk0MGI0MGVkYTAxYTFiMDcyODVjNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDAxZjJlYzE3NTkzYzEwNTRlYjQ2MzY3ZDg0NTNlZjI0YTE3M2NlOTZiNzExN2Q5MWY5YTY4ZDQ0ZmVmOGIwMSJ9"
+        }
+      ],
+      "id": "claim_3f4a1820e5094e1eaac765db5c544c13"
     }
   ],
   "verification": {

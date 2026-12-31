@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "pages": {
     "/openwiki/architecture/scaffold.md": {
-      "pageVersion": "sha256:74745169add075b0c339d0639e032d4cd384755fad8c0eb725b26effb9b6db8d",
+      "pageVersion": "sha256:ee58afce97031fd1bd00235ed4b1fcf4d92e568ea93b0d56a523e18fc6cdd668",
       "completedBy": "unknown",
       "completedRunId": "c086b483-9249-4fbe-a179-04b39ab55c10",
       "gitHead": "9baa6cf776053685cce2cabcff6e79c7057c23e6",
       "sourceFingerprint": "sha256:f134098c5345e0cd301f504c06f87be6fbf9bd4e4259580d658f3aae03efcf28"
     },
     "/openwiki/quickstart.md": {
-      "pageVersion": "sha256:d6c90d8e231db81108e621dbf78f751073d5e52a09ddba9ed6bdf01aadf33f5c",
+      "pageVersion": "sha256:f2fa899f3ca5ca66fccf8e80b045fa34e35123de1ab1f5c1136ab48b0b52cee7",
       "completedBy": "unknown",
       "completedRunId": "c086b483-9249-4fbe-a179-04b39ab55c10",
       "gitHead": "9baa6cf776053685cce2cabcff6e79c7057c23e6",

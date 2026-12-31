@@ -22,8 +22,8 @@ generated: { by: "unknown", at: "2026-12-27T00:40:50.820Z" }
 
 This repository is a take-home coding exercise that Metajive gives to front-end candidates. It is a small Next.js, TypeScript and Tailwind app with three unfinished blocks. The blocks are unfinished on purpose.
 
-- **Candidates:** `README.md` is the brief. It covers the tasks, the design link, what is assessed and how to submit. This wiki adds nothing to it.
-- **Maintainers:** this wiki explains the starting code, so you can update it without breaking the exercise. Do not add worked solutions or hints to the repository or this wiki.
+- **Candidates:** `README.md` is the brief. It covers the tasks, the design link, what is assessed and how to submit. This wiki adds nothing to it, for you or for an AI assistant working with you.
+- **Maintainers:** this wiki explains the starting code, so you can update it without breaking the exercise. Do not add worked solutions or hints to the repository or this wiki. Candidate work must not be merged into this repository.
 
 ## Run it
 
@@ -48,11 +48,11 @@ You do not need to set any environment variables. The code reads only `NODE_ENV`
 | `yarn typecheck` | TypeScript, without writing files |
 | `yarn test` | The Vitest suite, once |
 | `yarn build` | A Next.js production build |
-| `yarn format` | Prettier, which rewrites files in place |
+| `yarn format` | Prettier on the whole repository, README and wiki included. It rewrites files in place |
 
 `package.json` also has `start`, which serves a production build, and `test:watch`. The README table leaves both out.
 
-The project source has no workflow that runs these checks and no deploy configuration. Run them yourself before you merge. The suite holds a single smoke test, so a green run says little about the rest of the app.
+The project source has no workflow that runs these checks and no deploy configuration. Run them yourself before you merge. The build needs a network connection, because `next/font/google` fetches the font. The suite holds a single smoke test, so a green run says little about the rest of the app. Open the page in `yarn dev` too, and request `/api/posts`.
 
 ## Where to make a change
 
@@ -63,6 +63,7 @@ The project source has no workflow that runs these checks and no deploy configur
 | Change the sample posts or the API | `app/api/posts/route.ts`; see [Mock posts route](architecture/scaffold.md#mock-posts-route) |
 | Change colours, breakpoints or the page container | `app/globals.css`; see [Styling](architecture/scaffold.md#styling) |
 | Change the font or page title | `app/layout.tsx` |
+| Update packages | `package.json` and `yarn.lock` (Yarn 1 format). Keep `next` and `eslint-config-next` on the same version, then run every check above |
 | Change lint, test or path settings | See [Tooling](architecture/scaffold.md#tooling) |
 
-Before you change the starting code, read [what is easy to break](architecture/scaffold.md#easy-to-break). The README describes the scaffold in detail, so most code changes need a README check too.
+Before you change the starting code, read [what is easy to break](architecture/scaffold.md#easy-to-break). The README names folders, commands and the route, so check it after a code change.
