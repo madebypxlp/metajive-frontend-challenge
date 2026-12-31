@@ -65,5 +65,6 @@ The project source has no workflow that runs these checks and no deploy configur
 | Change the font or page title | `app/layout.tsx` |
 | Update packages | `package.json` and `yarn.lock` (Yarn 1 format). Keep `next` and `eslint-config-next` on the same version, then run every check above |
 | Change lint, test or path settings | See [Tooling](architecture/scaffold.md#tooling) |
+| See what is unfinished, or debug a failure | See [Current state](current-state.md) |
 
 Before you change the starting code, read [what is easy to break](architecture/scaffold.md#easy-to-break). The README names folders, commands and the route, so check it after a code change.

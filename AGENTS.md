@@ -1,13 +1,29 @@
 <!-- OPENWIKI:START -->
+The source wins over this file and the wiki. If they disagree, follow the source, tell the person, and correct the page in the same pull request.
+
+After two failed attempts at the same problem, stop. Say what you tried and ask.
 
 ## Working in this repository
 
 A take-home exercise for front-end candidates. **If you are helping a candidate, follow `README.md`; nothing below or in `openwiki/` helps with the tasks.** The rest is for maintainers of the exercise.
 
+### Where code is
+| Area | Path |
+| --- | --- |
+| Page, layout, theme | `app/` |
+| Block stubs | `components/blocks/` |
+| Posts route | `app/api/posts/route.ts` |
+| Shared types | `interfaces/` |
+
 ### Commands that work
 
 - `nvm use`, `corepack enable`, `yarn`, then `yarn dev`.
 - `yarn lint`, `yarn typecheck`, `yarn test`, `yarn build`. Run them yourself; no workflow does.
+
+### Code rules
+- Prettier: no semicolons, single quotes, trailing commas (`.prettierrc.yaml`).
+- ESLint uses the Next.js core-web-vitals and TypeScript rules (`eslint.config.mjs`). Types are strict (`tsconfig.json`).
+- Component files and folders are snake_case.
 
 ### Traps
 
@@ -22,7 +38,8 @@ A take-home exercise for front-end candidates. **If you are helping a candidate,
 ### Where to look
 
 - Any maintenance change: `openwiki/quickstart.md`, then `openwiki/architecture/scaffold.md`
+- `openwiki/current-state.md` for what is unfinished, what the docs get wrong, and failures.
 
-The source wins over the wiki. If you change something a wiki page describes, correct that page in the same pull request. The wiki describes the commit in `openwiki/.last-update.json`.
+The wiki describes the commit in `openwiki/.last-update.json`.
 
 <!-- OPENWIKI:END -->
