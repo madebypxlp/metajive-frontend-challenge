@@ -29,6 +29,7 @@ For people who maintain the exercise. It says nothing about how to complete the 
 
 - **The placeholder text in `components/blocks/text_image/text_image.tsx`:** also the check in `components/blocks/text_image/text_image.test.tsx`.
 - **The image host in `app/api/posts/route.ts`:** also `next.config.mjs`.
+- **The `md` or `xxl` breakpoint in `app/globals.css`:** also the same width in the `container` utility in that file.
 
 More are listed in [Easy to break](architecture/scaffold.md#easy-to-break).
 
@@ -37,6 +38,8 @@ More are listed in [Easy to break](architecture/scaffold.md#easy-to-break).
 | Symptom | Likely cause | Look in |
 | --- | --- | --- |
 | A test cannot resolve an `@/` import | The alias is set in one file only | `vitest.config.mts`, `tsconfig.json` |
+| `yarn build` fails while it fetches a font | The build has no network connection. `next/font/google` downloads the font | `app/layout.tsx` |
+| `yarn test` fails after a change to the `text_image` stub | The test looks for the placeholder text in the stub | `components/blocks/text_image/text_image.test.tsx` |
 | A style import fails after a move | The path to `styles/` is relative | The block's `.module.scss` file |
 
 ## Tests that protect behavior

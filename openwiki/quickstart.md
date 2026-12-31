@@ -52,7 +52,7 @@ You do not need to set any environment variables. The code reads only `NODE_ENV`
 
 `package.json` also has `start`, which serves a production build, and `test:watch`. The README table leaves both out.
 
-The project source has no workflow that runs these checks and no deploy configuration. Run them yourself before you merge. The build needs a network connection, because `next/font/google` fetches the font. The suite holds a single smoke test, so a green run says little about the rest of the app. Open the page in `yarn dev` too, and request `/api/posts`.
+The project source has no workflow that runs these checks and no deploy configuration. Run them yourself before you merge. There is no release step: candidates work from a copy of this repository, so a merged change is what the next one gets. The build needs a network connection, because `next/font/google` fetches the font. The suite holds a single smoke test, so a green run says little about the rest of the app. Open the page in `yarn dev` too, and request `/api/posts`.
 
 ## Where to make a change
 
@@ -61,7 +61,7 @@ The project source has no workflow that runs these checks and no deploy configur
 | Change the brief, time limit or submission steps | `README.md` |
 | Change a starting block | `components/blocks/`; see [Block stubs](architecture/scaffold.md#block-stubs) |
 | Change the sample posts or the API | `app/api/posts/route.ts`; see [Mock posts route](architecture/scaffold.md#mock-posts-route) |
-| Change colours, breakpoints or the page container | `app/globals.css`; see [Styling](architecture/scaffold.md#styling) |
+| Change colors, breakpoints or the page container | `app/globals.css`; see [Styling](architecture/scaffold.md#styling) |
 | Change the font or page title | `app/layout.tsx` |
 | Update packages | `package.json` and `yarn.lock` (Yarn 1 format). Keep `next` and `eslint-config-next` on the same version, then run every check above |
 | Change lint, test or path settings | See [Tooling](architecture/scaffold.md#tooling) |

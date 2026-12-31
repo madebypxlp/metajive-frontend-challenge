@@ -80,10 +80,10 @@ The README and the comment in the route both state the request and response, so 
 
 Two systems sit side by side:
 
-- **Tailwind 4**, run through PostCSS. There is no separate Tailwind config file: colours, breakpoints and the font are set in the `@theme` block of `app/globals.css`.
+- **Tailwind 4**, run through PostCSS. There is no separate Tailwind config file: colors, breakpoints and the font are set in the `@theme` block of `app/globals.css`.
 - **SCSS modules**, one per block. Each one loads `styles/_variables.scss`, which holds only a comment.
 
-`app/globals.css` also defines a project `container` utility with its own gutters and maximum width, and sets the root font size.
+`app/globals.css` also defines a project `container` utility with its own gutters and maximum width. It writes the widths 768px and 1780px out again instead of reading the `md` and `xxl` breakpoints, so change both places together. The same file sets the root font size to 62.5%, so 1rem is 10px.
 
 The column overlay, `components/generic/dev_grid/dev_grid.tsx`, uses that same `container` utility. A change to the utility moves the overlay and the blocks together.
 
