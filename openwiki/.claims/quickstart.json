@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:f3fa8ad0d3b448f2373f7b52aa650812d7c54ffe4eba5bcb511e4fe92437b1ac",
+  "claims": [
+    {
+      "id": "claim_ecbaa4341c884dce8569f3ae331e94cc",
+      "statement": "The repository is a take-home front-end exercise in which candidates implement three blocks in a Next.js, TypeScript and Tailwind app.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L1-L9",
+          "version": "repo-lines-v1:sha256:4fcd849c307786bb1c3784d391ab3893e106fd0b8724b55c6ec130bbd28e3e25:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTY3NDE0ZTYxMzU1NDY2YWIyYTUyMDg0MzYxMjhiZjJhMmYzNDI4N2U0Y2FlNTE1YzZlYTBkNTFkNTYzOTQyNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDNhNmJhZTFkZWQ1NjY1ODRhYzY0YWU3NjMyMjQ1ZGViMGZiNmEzMGI5NGYzMTBiZDM2M2FjOGY0M2JjM2I0OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDAxZjJlYzE3NTkzYzEwNTRlYjQ2MzY3ZDg0NTNlZjI0YTE3M2NlOTZiNzExN2Q5MWY5YTY4ZDQ0ZmVmOGIwMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fa9fff45c48e47a3ae64a92b141db736",
+      "statement": "The project pins Node 22.13 in .nvmrc and the README sets it up with Yarn.",
+      "evidence": [
+        {
+          "resource": "repo://.nvmrc#L1-L1",
+          "version": "repo-lines-v1:sha256:95a87ee2410c09fcf21915573826d87db2bfc4ff19b1e9c42f3b1f3bf7c3cdcb:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTVhODdlZTI0MTBjMDlmY2YyMTkxNTU3MzgyNmQ4N2RiMmJmYzRmZjE5YjFlOWM0MmYzYjFmM2JmN2MzY2RjYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTVhODdlZTI0MTBjMDlmY2YyMTkxNTU3MzgyNmQ4N2RiMmJmYzRmZjE5YjFlOWM0MmYzYjFmM2JmN2MzY2RjYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://README.md#L50-L57",
+          "version": "repo-lines-v1:sha256:d1ed5b7aaa52ab727722ae414a9bdf5517989b6aea21ab0f561f9af30ba4b9ca:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjRkNDhkNzU1NWZhNGZlMTI4N2JmNWM2N2RhMDcwYTM4NjA5YjJmZmE2MGY2MmE4OTg0ZmJlZTY3MDlkYWRiOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDAxZjJlYzE3NTkzYzEwNTRlYjQ2MzY3ZDg0NTNlZjI0YTE3M2NlOTZiNzExN2Q5MWY5YTY4ZDQ0ZmVmOGIwMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzA2ODk0ZjgyMjI2NjJjN2RmZGM4ZGMwMzA1YWFjYjUwYTAzMzYxY2Q4ZGZmMGYyZDdlZTI0Y2NjN2M5NjZhMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d9376a73801a4343bacc2c7031b81201",
+      "statement": "NODE_ENV is the only environment variable the page reads, and it controls the development column overlay.",
+      "evidence": [
+        {
+          "resource": "repo://app/page.tsx#L6-L13",
+          "version": "repo-lines-v1:sha256:a7b1ee1ce9f1341825b785349a46006726579fc7ef13602af2356493d87f86a0:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjE2NGQ0ZTJhOTQxNTM2MjIzYmJjYTdjMzBmYWViNDFmMGQ2MjU2NTliNDAzNjExYzlhODRhYjVkMzRhNGU1NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmFmYmEwNTI3YzM5NTNjNGI2ZTBlNWI1NzM5YmE4MzYxMmY4MDUzYmNkYzk0NjY3MzAxOTNjZDFkNTkwYjQwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTBjOTQ3OWNjODczODgwZDc0ODk4NTU5ZGJmYjU3NTMxYjk3NmI2NDIyYjliN2VlYmM4NjgwNmVhNmVhNTAxNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2VhN2NjMGVhYzAwMGM4ZDM2ZDJmMWZkMDcyOTYyZWRlMTYyNmYzNThiY2MyZGFhOTVjMjBkMzVjNDc2ODk5ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_077e5be259f74365a22a7adf3d7955fb",
+      "statement": "package.json defines lint, typecheck, test, build and format scripts, plus start and test:watch, which the README table omits.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L59-L68",
+          "version": "repo-lines-v1:sha256:3f6c6d15235d62920ea5adb29745ef1b86e39e2bf988b1c2a80924b12850953b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU4OWE4MDJhMGY1NTFmODQ4Nzc0ZmY1MTA2N2RhNTFjZjA3MjJjMjcwNGJmMGY0ZmRhYTZiOTIyZWI4YzEyMDQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjY2YjM3ZWZkZTA3ZWIzY2IwMzkxOWVhNTRhOGY5NDU4Y2QzYzQwNDAzYTA2MzE3NTkyN2IwNjYyM2JjN2YyZGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ4NDZjZTAwMTM1NzAxYTRjOGE5Y2EyYTBjMzQyYWM1OGI4YWNmZjBmM2E5OTI5YWU4YTdmMGY5NmJkOTI0YzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVjMjc2ZDcwYWJjN2M1NDNhNDNiODkyODQ2MDQxYTM4ZjRlYzExZjMzOWZhYTk2NWMxNjYxNTViNzg4YTc4ZGIifQ"
+        },
+        {
+          "resource": "repo://package.json#L5-L14",
+          "version": "repo-lines-v1:sha256:179857f150f478e86800e308960f27fa2b74f0c71c460b383ccd0aa8d1f9baed:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0ODMzZDU5NDljMDNhNDBjYTk1MjQ5MTYxMGE2NjU5NjQ0YjNhYTQ2NjM2MmY3OTkwMjBkYmYxOTgxNTQ3ZGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRkNWNkMmZiNGYzZGY4ODQ1MTUyNTViMzk1MjNmMmY4YjU0NzJiZWVhOWY1NjZmZmNhMjA0ZGI4MDI1NjEwNDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE2NDc0ODgxNGU3YzE4YmI3ODkzNWIzM2YyMmFkOGNiNjA5ZjliYTE1ODFmYWNhOWYwMWMyYjkxZDg2NDk4ZDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM2MGYzNmNmNjhkZmQ2NzQxOTBkMWJhMGIyMDNmODgwNzkwMGM0ZDExNGNmYTUzZDUwZGVhMDM5Njk2N2E0YTkifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_925db073817242b998a8b89cbbe7f4ad",
+      "statement": "The README is the candidate brief and covers assessment, tasks and submission.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L149-L156",
+          "version": "repo-lines-v1:sha256:b22b0196adc46562bf5773181b6d64604bd2640b46ec42476a5c84fc15687673:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjNiNTc2M2FkYmY4NGY3MmYxZTk5MWY2OTE1OTYxZjc2MDkyZWU3Yjg0ZGVkZTMwODZlODgyMzIzMzk2NzMzNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjZmMjIzNzk2Yzg2NTY1ZmY4ZjU4ZTUyMDFkNTA0NzY3MTMxNTRkMWQxNzkxMTgyODFhYTE3NTlmOGRjOGM3ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDAxZjJlYzE3NTkzYzEwNTRlYjQ2MzY3ZDg0NTNlZjI0YTE3M2NlOTZiNzExN2Q5MWY5YTY4ZDQ0ZmVmOGIwMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWYxYWQwZjQ2MWVmYzhlNDQ4ZmM0MjQ5NmQyYzk4NmFkNDVjMTQ5ZjA5NzJmYWNjODlkZjI0YmEyMTI2NmU3ZSJ9"
+        },
+        {
+          "resource": "repo://README.md#L34-L46",
+          "version": "repo-lines-v1:sha256:5a70dd173c448be2edb494d1dc218a00e57be44969e480b5808a1e686ea947c1:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjljMmM0MWE0NGVhYWNhN2IxYWE3NDQyNDJlOTM0ZGUxMjJjNDlkMjNiOGVjMjkxY2FkZmE1MjQ4ZDcwMTYyOTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYwZDQ4ZDI0MWZjMzFiMGE2MTY2ZTBlNmEwYmJjNjcxZjg3ZDkyZDkzODUwYTNlMWE3NjdmYzZmZTg0MzMwMzQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEifQ"
+        },
+        {
+          "resource": "repo://README.md#L89-L121",
+          "version": "repo-lines-v1:sha256:14f67c4e24e08978f7278bfd2dbd738477b9718331f5c034fa8f9373e5550082:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkYjg0ZDEwYmJjZjU3YTczMjIzOGIxNGU2ZDMxYTVlMTI0N2IyZjdlNGIwOGNkNGVhNDY1ZDZjZTc2YjkxNzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU2N2M4ZWIzMjcxNGIxOTc2MTMyZDg4YmNhMTFiOWNkNzRkZjk0ZGI3ZTIzOGQzNzQ1ZjhmNWIwZjg4YjJlMGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjAwMWYyZWMxNzU5M2MxMDU0ZWI0NjM2N2Q4NDUzZWYyNGExNzNjZTk2YjcxMTdkOTFmOWE2OGQ0NGZlZjhiMDEifQ"
+        }
+      ]
+    },
+    {
+      "statement": "yarn format runs Prettier in write mode on the whole repository.",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L13-L13",
+          "version": "repo-lines-v1:sha256:893558275449dd29cabd595eb06e920b3a54f9a7fd0ff5ae83902a55dd74fe45:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODkzNTU4Mjc1NDQ5ZGQyOWNhYmQ1OTVlYjA2ZTkyMGIzYTU0ZjlhN2ZkMGZmNWFlODM5MDJhNTVkZDc0ZmU0NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODkzNTU4Mjc1NDQ5ZGQyOWNhYmQ1OTVlYjA2ZTkyMGIzYTU0ZjlhN2ZkMGZmNWFlODM5MDJhNTVkZDc0ZmU0NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDUzYmI4NTkwZTA0MzRlMjliMWY0Njk5ZDUzN2ZhOWI2N2U2MmJlOGRhZDBjOTIzNjM5ZjdlMTgzZTc1YTRkNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTg0MWEyYjRkOWVlYjYzNWY4ZjhkOTg1ZTJlYjJmODUyYzdlNGRjMWU5OWZjYzNmM2I4NzJhMzdkODg3MzI5OCJ9"
+        }
+      ],
+      "id": "claim_1a33a3fe87f84476b2bc956bf69e6d44"
+    },
+    {
+      "statement": "next and eslint-config-next are pinned to the same version range, and the lock file is in Yarn 1 format.",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L16-L16",
+          "version": "repo-lines-v1:sha256:36978588a8d49299d51f68348e198258b31445efa66ac646be6b1b1cb5947633:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzY5Nzg1ODhhOGQ0OTI5OWQ1MWY2ODM0OGUxOTgyNThiMzE0NDVlZmE2NmFjNjQ2YmU2YjFiMWNiNTk0NzYzMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzY5Nzg1ODhhOGQ0OTI5OWQ1MWY2ODM0OGUxOTgyNThiMzE0NDVlZmE2NmFjNjQ2YmU2YjFiMWNiNTk0NzYzMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWU4NzM3M2MzZTQ5ZDMyNTE0MzY5MTU2Yjk1YTZjMmNmMDhmM2IzMmU5ZWQ4ZjEzZTU1MjA3ODZhZDc2OTQ0YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzVjOTUwOTU4MjI1MTU1YTA1OTdlZDIwNWM5OTM0ZTdlN2Y0OTI5MTZlNmYzZmNjMDkwM2FhZTE5NGI5YTViZSJ9"
+        },
+        {
+          "resource": "repo://package.json#L32-L32",
+          "version": "repo-lines-v1:sha256:8ed86a6e21707eced454286f467bbb58e986c4e347f5602bb5355ff9ca49e3d4:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGVkODZhNmUyMTcwN2VjZWQ0NTQyODZmNDY3YmJiNThlOTg2YzRlMzQ3ZjU2MDJiYjUzNTVmZjljYTQ5ZTNkNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGVkODZhNmUyMTcwN2VjZWQ0NTQyODZmNDY3YmJiNThlOTg2YzRlMzQ3ZjU2MDJiYjUzNTVmZjljYTQ5ZTNkNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGRkYzkzYjVhNWY2MjgwZWE3ZmFiNmUxZjRhNmJiNDY1NzllOGM5NWRiMzA0ZDk0MTViMjBhMTY2ZTNjMDc2YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTk5ZWM4MTFiZDhhNWI0NzllNzBmYTM0Y2Q0OTNlYzg0ZTRlY2RkMjRlZDM5MTVkZTNjODFiOWI0NzFiNzAwNiJ9"
+        },
+        {
+          "resource": "repo://yarn.lock#L1-L2",
+          "version": "repo-lines-v1:sha256:c0e6c050895031c2546c5d457297d6bb1132fb1cdd86a72f0e2d48c08551a066:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjNkZGE0OWE4OGIyZWI5MjBiZTNkNjFmM2MxNzc1ZDk3ODUyZTI3OThkNTZmYjk1MmE0NTM1NjljN2E4NDUwYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjc1ZWUwNWM4MDA5NWZhNzRmNTMwMWY2Nzk4YjBjYzQxYjExMWRhNjliZDIzZmU2NzMwOGVjYmVkMjRmOWYxZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzhiMGQ0ZWQzYWYzMjA5NjA1MDI1NDcxZWI1NWUwOWI1M2U4N2FhMzYxY2YxMzZiYWYwMjNhNDYxYTAwYWU1NSJ9"
+        }
+      ],
+      "id": "claim_5a8fbbd3da0c4bd79ca98b9ffe6800bd"
+    },
+    {
+      "statement": "The layout loads its font through next/font/google.",
+      "evidence": [
+        {
+          "resource": "repo://app/layout.tsx#L2-L10",
+          "version": "repo-lines-v1:sha256:38a4c353d7c8ded796d46ed31d8df7b4d27213920d98ecaa1b7e1d42c59e5363:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjNiNWQ2NjQ0Mjc5NDQ2MWVjYTVhZjA5ZmY1NDI0YjdiZjQyNTk2Njc0MDk0NGM5NTYzNzYzMjk3ZTdlMjUyNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODU4MGI3NjUxOGRhZTk3OWZhZWJkMDIzNjdhMjkyOTJhNTBkOTc2MDkyMjUxYTM4YTZjZTMwODgwYmE0MjgyNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjEsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2NhNzE3ODY3NGUxN2YxZjUyMTE1M2UxZTE3YzBkNzVhYzQ4ODJlNWU0NmYxMzJlNWYzNDk2MjU2NmEwMzBlNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2YwNDcwOWE4ZDQ1NTY1ODIyOGQ0M2IwYWJmMWRjYmY2NjE4ZDhmZDk0MDM2YjUwNDExMjQzNjlmM2ZhNWUwNSJ9"
+        }
+      ],
+      "id": "claim_2a15c9c26a0b46f095b2be44d0e8f15d"
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-12-27T00:40:50.820Z"
+  }
+}
